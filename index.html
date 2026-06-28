@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When Can Generated Video Become Reliable 3D Evidence?</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6f1e8;
+      --ink: #1a1e24;
+      --muted: #5a626f;
+      --line: #ded7ca;
+      --red: #c4484d;
+      --blue: #1967ad;
+      --teal: #188b79;
+      --orange: #e0792f;
+      font-family: Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+    }
+    main {
+      width: min(1120px, calc(100vw - 32px));
+      margin: 0 auto;
+      padding: 32px 0 56px;
+    }
+    header {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: end;
+      border-bottom: 2px solid var(--line);
+      padding-bottom: 22px;
+      margin-bottom: 26px;
+    }
+    .kicker {
+      color: var(--red);
+      font-weight: 800;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: clamp(34px, 6vw, 72px);
+      line-height: .92;
+      letter-spacing: 0;
+      margin: 0;
+      max-width: 780px;
+    }
+    .authors {
+      color: var(--muted);
+      font-weight: 700;
+      text-align: right;
+      line-height: 1.35;
+      min-width: 250px;
+    }
+    .links {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 22px 0 30px;
+    }
+    a.card {
+      display: block;
+      border: 2px solid var(--line);
+      background: #fff;
+      border-radius: 10px;
+      padding: 18px 18px 20px;
+      color: inherit;
+      text-decoration: none;
+      min-height: 138px;
+    }
+    a.card strong {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+    a.card span {
+      display: block;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.35;
+      font-weight: 700;
+    }
+    .poster { border-top: 10px solid var(--orange); }
+    .orbit { border-top: 10px solid var(--blue); }
+    .bench { border-top: 10px solid var(--teal); }
+    .poster-frame {
+      background: white;
+      border: 2px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .poster-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .note {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.45;
+      margin-top: 18px;
+      font-weight: 700;
+    }
+    @media (max-width: 760px) {
+      header, .links { grid-template-columns: 1fr; }
+      .authors { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <div class="kicker">ICVSS 2026 poster resources</div>
+        <h1>When Can Generated Video Become Reliable 3D Evidence?</h1>
+      </div>
+      <div class="authors">
+        Chenrui Fan, Paolo Favaro<br>
+        Computer Vision Group, University of Bern
+      </div>
+    </header>
+
+    <section class="links" aria-label="Resource links">
+      <a class="card poster" href="poster_submission.pdf">
+        <strong>Full poster PDF</strong>
+        <span>A0 poster with the reconstruction, benchmark, and camera-diagnostic story.</span>
+      </a>
+      <a class="card orbit" href="https://arxiv.org/pdf/2606.24799">
+        <strong>OrbitForge paper</strong>
+        <span>Text-to-3D Scene Generation via Reconstruction-Anchored Video Synthesis.</span>
+      </a>
+      <a class="card bench" href="https://arxiv.org/pdf/2606.24829">
+        <strong>GeoT2V-Bench paper</strong>
+        <span>Benchmarking 3D Consistency in Text-to-Video Models via 3D Reconstruction.</span>
+      </a>
+    </section>
+
+    <section class="poster-frame" aria-label="Poster preview">
+      <img src="poster_submission_preview.png" alt="Poster preview: When can generated video become reliable 3D evidence?">
+    </section>
+
+    <p class="note">
+      Backup links: arXiv 2606.24799 and arXiv 2606.24829.
+    </p>
+  </main>
+</body>
+</html>
